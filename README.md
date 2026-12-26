@@ -17,10 +17,11 @@ It holds no reusable workflows. A repository that needs one calls
 These settings live outside any file, so they are listed here. Each line says whether
 it is in place yet.
 
-- **Discussions:** on in this repository. *Done.*
-- **Organization discussion source:** this repository, set under
+- **Discussions:** on in [`community`](https://github.com/toge-studio/community), and
+  off in this repository, so moderators need no write access here. *Done.*
+- **Organization discussion source:** `community`, set under
   **Settings → Discussions**. *Not yet.*
-- **Avatar:** upload `brand/org-avatar.png` under **Settings → Profile picture**. *Not yet.*
+- **Avatar:** upload `brand/org-avatar.png` under **Settings → Profile picture**. *Done.*
 - **Code scanning:** CodeQL default setup, enabled for all repositories at the
   organization level. *Not yet.*
 - **Private vulnerability reporting:** on for every repository, so the security
