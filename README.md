@@ -20,7 +20,7 @@ it is in place yet.
 - **Discussions:** on in [`community`](https://github.com/toge-studio/community), and
   off in this repository, so moderators need no write access here. *Done.*
 - **Organization discussion source:** `community`, set under
-  **Settings → Discussions**. *Not yet.*
+  **Settings → Discussions**. *Done.*
 - **Avatar:** upload `brand/org-avatar.png` under **Settings → Profile picture**. *Done.*
 - **Code scanning:** CodeQL default setup, enabled for all repositories at the
   organization level. *Not yet.*
