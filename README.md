@@ -22,7 +22,8 @@ it is in place yet.
 - **Organization discussion source:** `community`, set under
   **Settings → Discussions**. *Done.*
 - **Avatar:** upload `brand/org-avatar.png` under **Settings → Profile picture**. *Done.*
-- **Code scanning:** CodeQL default setup, enabled for all repositories at the
-  organization level. *Not yet.*
-- **Private vulnerability reporting:** on for every repository, so the security
-  policy's **Report a vulnerability** button exists. *Not yet.*
+- **Code scanning:** CodeQL default setup, on for every public repository through the
+  organization's default security configuration, *GitHub recommended*. *Done.*
+- **Private vulnerability reporting:** on for every public repository through the
+  same configuration, so the security policy's **Report a vulnerability** button
+  exists. *Done.*
